@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+temp_uploads/
+
+# Arquivos de dados privados do usuário na raiz do projeto
+Apontamentos Audiencias Assembleia Fiscaliza.docx
+benchmarking-houer.xlsx
+serie_historica_abr26.xlsx
+
+# Resultados temporários de testes locais
+test_files/no_gift_dashboard.html
+test_files/free_mode_dashboard.html
+test_files/*_dashboard.html
